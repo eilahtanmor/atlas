@@ -1,0 +1,54 @@
+:root {
+
+    /* Backgrounds */
+
+    --background: #F8F7F4;
+    --surface: #FFFFFF;
+    --surface-soft: #F3F5F2;
+
+    /* Primary Palette */
+
+    --sage: #8FAE9D;
+    --sage-dark: #6F8E7D;
+
+    --mist: #DDE8E2;
+
+    --sky: #D9E6EE;
+
+    --lavender: #E8E2F0;
+
+    --sand: #F1E7D7;
+
+    /* Text */
+
+    --text: #2E3331;
+
+    --text-light: #7C8782;
+
+    /* Effects */
+
+    --shadow: 0 15px 40px rgba(0,0,0,.08);
+
+    --radius:28px;
+
+}
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+body{
+
+    font-family: "Manrope", sans-serif;
+
+    background:var(--background);
+
+    color:var(--text);
+
+}
